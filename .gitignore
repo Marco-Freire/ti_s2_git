@@ -1,0 +1,5 @@
+#arquivos que deve ser ignorados
+minhas_memorias.txt
+
+#pastas que serão ignoradas
+\nova_pasta
